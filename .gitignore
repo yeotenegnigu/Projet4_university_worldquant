@@ -1,0 +1,9 @@
+# Fichiers temporaires Jupyter
+**/.ipynb_checkpoints/
+
+# Base de données volumineuse
+nepal.sqlite
+
+# Fichiers Python temporaires
+__pycache__/
+*.pyc
